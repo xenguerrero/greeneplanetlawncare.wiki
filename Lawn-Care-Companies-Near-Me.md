@@ -70,7 +70,7 @@ Lawn mowing
 
 * Fertilizing
 
-Our team is passionate about making sure our clients are happy with their grass lawns and we take pride in putting smiles on our customer's faces. We look forward to [serving you!](https://www.springfieldmissourilawncare.com/)!
+Our team is passionate about making sure our clients are happy with their grass lawns and we take pride in putting smiles on our customer's faces. We look forward to [serving you!](https://www.springfieldmissourilawncare.com/)
 
 Give us a call today, at 417-374-2667!
 
